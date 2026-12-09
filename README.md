@@ -25,3 +25,5 @@ Inspired by Michael John Harris’s graduate proseminar, *On the Existence of Tr
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+Cards can be swapped by drag and drop, click, or keyboard selection. **Undo swap** restores the previous board. Showing the solved board or resetting starts a new swap history.
